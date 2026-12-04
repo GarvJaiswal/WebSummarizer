@@ -24,6 +24,7 @@ An AI-powered web application that summarizes webpage content into concise, easy
 WebSummariser/
 │
 ├── summarizer.py       # Main application logic
+├── app.py       # Main application logic
 ├── requirements.txt    # Project dependencies
 ├── .env                # Environment variables (not committed)
 ├── .gitignore          # Git ignored files
@@ -76,7 +77,7 @@ Never commit your `.env` file or expose your API key publicly.
 ### 5. Run the Application
 
 ```bash
-python summarizer.py
+python app.py
 ```
 
 Once the application starts, open the local Gradio URL displayed in your terminal to access the web interface.
